@@ -1,0 +1,15 @@
+{
+  "name": "jam-beacon-worker-template",
+  "author": "ChromeHowl",
+  "license": "SEE LICENSE IN LICENSE FILE - PROPRIETARY",
+  "copyright": "Copyright (c) 2026 ChromeHowl - All Rights Reserved",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy --config wrangler.toml"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

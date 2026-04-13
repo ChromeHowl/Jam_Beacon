@@ -1,0 +1,22 @@
+# ChromeHowl Jam Beacon Backend
+# Copyright (c) 2026 ChromeHowl
+#
+# All Rights Reserved.
+# This configuration is part of proprietary ChromeHowl software.
+# Unauthorized use is prohibited.
+
+name = "jam-beacon-worker"
+main = "worker.js"
+compatibility_date = "2024-06-01"
+
+[vars]
+REDIRECT_URI = "https://jam-beacon-worker.workers.dev/sl/callback"
+
+[durable_objects]
+bindings = [
+  { name = "SESSION_DO", class_name = "SessionDO" }
+]
+
+[[migrations]]
+tag = "v1"
+new_classes = ["SessionDO"]
